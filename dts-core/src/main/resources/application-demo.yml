@@ -1,8 +1,8 @@
 dts:
   # 开发者应该设置成自己的wx相关信息
   wx:
-    app-id: wx4901b319ace4f88a
-    app-secret: 45bae4a701e7ec35bca38fdedxxxxxx
+    app-id: wx5518bb2edcf57e62
+    app-secret: 34249b7ba98f224bd91de3c228935324
     mch-id: 1538666666
     mch-key: 1538xxxxxx-1538xxxxxx-1538xxxxxx
     notify-url: https://test.dtsshop.com/demo/order/dtsNotify
@@ -131,7 +131,7 @@ spring:
       url:  jdbc:mysql://localhost:3306/dts-demo?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC&allowPublicKeyRetrieval=true&verifyServerCertificate=false&useSSL=false
       driver-class-name:  com.mysql.jdbc.Driver
       username:  root
-      password:  Ab888888
+      password:  haitao817679
       initial-size:  10
       max-active:  50
       min-idle:  10
